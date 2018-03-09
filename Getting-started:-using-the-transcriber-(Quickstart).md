@@ -4,7 +4,7 @@
 3) Log in.
 4) `Download data` button.
 5) Select an item list. To create item lists, you'll need to head to the [Alveo website](https://app.alveo.edu.au/) and create a list from one of the collections.
-6) Select an item.
+6) On the transcriber app, select an item.
 7) (Optional) Change recorded audio source. The preferred one is selected by default.
 8) Push the `Transcribe` button.
 9) (Optional) Click the `Autosegment` button. May take a moment depending on the size of the audio file. This will save you having to segment every single part of the audio file manually.
