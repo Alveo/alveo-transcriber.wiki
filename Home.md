@@ -1,1 +1,1 @@
-Welcome to the alveo-transcriber wiki!
+Welcome to the Alveo Transcriber repository. This is a web application that aims to create an extremely portable, offline-first transcription tool.
