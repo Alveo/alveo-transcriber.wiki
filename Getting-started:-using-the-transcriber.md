@@ -51,3 +51,7 @@ The transcriber makes use of an additional Alveo service to automatically segmen
 Data including transcriptions will get saved locally inside of your webbrowser offline cache. Transcriptions can be exported from the cache via the `Export CSV` and `Export JSON` buttons. Importing transcriptions is currently not possible.
 
 **Important:** Clearing browser history may destroy your transcriptions. Please be careful when doing so.
+## Mobile view
+There is a basic mobile transcriber view available. The button is located at the top-left of the transcription area (you may need to scroll up to the top of your transcriptions to see it). You can return to the list view by pushing the button again in the top-left.
+
+The mobile view is designed to display effectively on screens of all shapes and sizes, however it is mainly intended to be used on devices without a large screen.
