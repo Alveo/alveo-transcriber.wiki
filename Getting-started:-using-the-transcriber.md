@@ -32,4 +32,23 @@ Once the data has been downloaded, you will note that there is an audio source d
 
 Once ready, click the Transcribe button.
 
-## Transcribing
+**Note:** Only the selected audio source will ever be downloaded. This is important to know if you need to cache multiple audio sources.
+# Transcribing
+## Layout
+The transcribing screen will present to you the following:
+* The identifier of the chosen item
+* The toolbar, containing controls to exit, export and utilise external services such as the auto segmentor.
+* A waveform. This is where you can create, resize and edit regions by dragging your mouse (or finger for touch supported devices) along the waveform.
+* Player controls, e.g pausing, playing, zoom and repeat last X seconds.
+* The transcription area. This is where when you have some segments created on the waveform, you will see areas to fill in text, replay or delete segments.
+## Hotkeys
+The transcriber makes use of tab and shift-tab to go to the next and previous segment respectively.  
+Escape can be used to replay the current segment.
+
+You can check/uncheck the autoplay checkbox to determine whether selecting another segment will make it play automatically.
+## Autosegment
+The transcriber makes use of an additional Alveo service to automatically segment audio files for your convenience. Use of this service requires an active internet connection. To use the autosegmentor, click the `Autosegment` button at the top. Please take important note of the dialogue that warns you that any existing transcriptions you have on the current item will be replaced by what the service produces.
+## Saving & Exporting
+Data including transcriptions will get saved locally inside of your webbrowser offline cache. Transcriptions can be exported from the cache via the `Export CSV` and `Export JSON` buttons. Importing transcriptions is currently not possible.
+
+**Important:** Clearing browser history may destroy your transcriptions. Please be careful when doing so.
