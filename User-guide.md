@@ -42,16 +42,16 @@ The transcribing screen will present to you the following:
 * Player controls: pausing, playing, zoom and repeat last X seconds.
 * The transcription area. This is where when you have some segments created on the waveform, you will see areas to fill in text, replay or delete segments.
 ## Hotkeys
-The transcriber makes use of tab and shift-tab to go to the next and previous segment respectively. The Escape key can be used to replay the current segment.
+The transcriber makes use of `tab` and `shift`-`tab` to go to the next and previous segment respectively. The `escape` key can be used to replay the current segment.
 
 You can check/uncheck the autoplay checkbox to determine whether selecting another segment will make it play automatically.
 ## Autosegment
-The transcriber makes use of an additional Alveo service to automatically segment audio files for your convenience. Use of this service requires an active internet connection. To use the autosegmentor, click the `Autosegment` button at the top of the transcriber view. Please take important note of the dialogue that warns you that any existing transcriptions you have on the current item will be replaced by what the service produces.
+The transcriber makes use of an additional Alveo service to automatically segment audio files for your convenience. Use of this service requires an active internet connection. To use the autosegmentor, click the `Autosegment` button at the top of the transcriber view. Please take important note of the dialogue that warns you that any existing transcriptions on the item you are transcribing, will be replaced by what the service produces.
 ## Saving & Exporting
-Data including transcriptions will get saved locally inside of your webbrowser offline cache. Transcriptions can be exported from the cache via the `Export CSV` and `Export JSON` buttons. Importing transcriptions is currently not possible.
+Data including transcriptions will get saved locally inside of your webbrowser offline cache. Transcriptions can be exported from the cache via the `Export CSV` and `Export JSON` buttons. Importing transcriptions is currently not possible. Saving transcriptions online is a planned feature.
 
 **Important:** Clearing browser history may destroy your transcriptions. Please be careful when doing so.
 ## Mobile view
-There is a basic mobile transcriber view available. The button is located at the top-left of the transcription area (you may need to scroll up to the top of your transcriptions to see it). You can return to the list view by pushing the button again in the top-left.
+There is a basic mobile transcriber view available. The button is located next to the autoplay checkbox, at the top right of the transcription area. You can return to the list view by pushing the same button again.
 
-The mobile view is designed to display effectively on screens of all shapes and sizes, however it is mainly intended to be used on devices without a large screen.
+The mobile view is designed to display more effectively on screens of all shapes and sizes, however it is mainly intended to be used on devices without a large screen. Swipe support to move between annotations is planned.
