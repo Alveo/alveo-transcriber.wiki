@@ -4,8 +4,8 @@ Please provide us as much information as possible. You can work with the example
 
 ***
 ##### Operating System(s) problem identified with:
-Windows 10
-##### Web Browser(s) problem identified with (please include versions):
+Windows 10, Android
+##### Web Browser(s) problem identified with (please include versions if possible):
 Firefox 58  
 Chromium 63
 ##### A detailed description of the problem, what were you doing at the time:  
@@ -13,4 +13,4 @@ Refreshing the item list takes you to the annotation view. I was annotating some
 ##### What the expected outcome was meant to be:
 Refreshing the page should refresh the item list
 ##### Other information:
-Please see attached screenshots and console log.
+Please see attached screenshots and browser console log.
