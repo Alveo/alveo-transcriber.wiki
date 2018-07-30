@@ -1,4 +1,4 @@
-To report an issue, please head to the [issue tracker](https://github.com/Alveo/alveo-transcriber/issues).
+To report an issue, please head to the [issue tracker](https://github.com/Alveo/alveo-transcriber/issues). Where possible, please check if your issue is already reported in the tracker, as there may be information to help you.
 
 Please provide us as much information as possible. You can work with the example below as a guideline for what we would find most helpful.
 
